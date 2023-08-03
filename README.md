@@ -34,7 +34,7 @@
 
 ## <!-- estatisticas -->
           
-### Comunicação não é só falar, ver ou ouvir, é fazer entender!
+### 🧠 Comunicação não é só falar, ver ou ouvir, é fazer entender!
 ## <!-- frase -->
 
 <div align="center">
