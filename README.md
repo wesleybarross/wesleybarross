@@ -43,8 +43,8 @@
 
 
 <div>
-  <h3>Meus Projetos</h3>
-   <p>Calculadora Projeto: Clique <span><a href="calculadora-projeto2.netlify.app" target="_blank">aqui</a></span>.</p>
+  <h3>Meus Projetos:</h3>
+   <p>Projeto Programador: Clique <span><a href="https://wesleybarrosprogramador.netlify.app" target="_blank">aqui</a></span>.</p>
 </div> 
 
 ## <!-- Meus Projetos -->
