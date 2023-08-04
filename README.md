@@ -37,6 +37,14 @@
 ### 🧠 Comunicação não é só falar, ver ou ouvir, é fazer entender!
 ## <!-- frase -->
 
+
+<div>
+  <h3>Meus Projetos</h3>
+   <p>Calculadora Projeto: Clique <span><a href="calculadora-projeto2.netlify.app" target="_blank">aqui</a></span>.</p>
+</div> 
+
+## <!-- Meus Projetos -->
+
 <div align="center">
 <br><p align="centre"><b>✅Contagem de visitantes no meu Perfil✅</b></p>
 <p align="center"><img align="center" src="https://profile-counter.glitch.me/{wesleybarross/count.svg" /></p>
@@ -54,6 +62,8 @@
    <img align='center' alt="nuvens" src="https://media.giphy.com/media/K7o9FdCoDnwEo/giphy.gif" width="100">
    <img align='center' alt="nuvens" src="https://media.giphy.com/media/K7o9FdCoDnwEo/giphy.gif" width="100">
    </div>
+
+
 
    <br></br>
    <div>
