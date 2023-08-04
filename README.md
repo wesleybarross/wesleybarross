@@ -4,7 +4,11 @@
 💬 Estou no 3º Semestre de Análise e Desenvolvimento de Sistemas.<br>
 🏡 São Paulo (São Paulo) ✈️ Brasil <br>
 
-<img align="center" height="80" width="150" src="https://media.tenor.com/S4xlGgkcxmIAAAAi/lee-sin.gif"><br>
+<div style="display: inline_block"><br>
+<img align="center" height="80" width="150" src="https://media.tenor.com/S4xlGgkcxmIAAAAi/lee-sin.gif">
+<img align="center" height="80" width="150" src="https://camo.githubusercontent.com/cb8de9fff29c2c2818367ab2c6a71db736aa519da843343aad2884647fc79d64/68747470733a2f2f692e696d6775722e636f6d2f3534674f3072772e676966">
+</div>
+<br><br>
 
 ## <!-- quem sou eu? -->
 
