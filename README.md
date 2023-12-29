@@ -1,7 +1,7 @@
 ## Olá! Eu sou o Wesley Barros 🤖
 
 🕹️ Sou um amante e entusiasta de games e tecnologia ! <br>
-💬 Estou no 3º Semestre de Análise e Desenvolvimento de Sistemas.<br>
+💬 Estou no 4º Semestre de Análise e Desenvolvimento de Sistemas.<br>
 🏡 São Paulo (São Paulo) ✈️ Brasil <br>
 
 <div style="display: inline_block"><br>
