@@ -20,7 +20,8 @@
 
 ## <!-- rede sociais -->
 
-## Algumas tecnologias que eu uso no dia a dia :
+## Algumas tecnologias que eu uso no dia a dia <img src = "https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/gifs/code.gif" width = 32px height=32px>
+</div>
 
 <div style="display: inline_block"><br>
   <img align="center"  height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"/>
