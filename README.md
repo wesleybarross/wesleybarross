@@ -32,7 +32,6 @@ Trabalho com suporte técnico, infraestrutura, Microsoft 365, Active Directory e
 |---|---|
 | [**Jarvis**](https://wesleybarross.github.io/Jarvis/) | Assistente de voz web com inteligência artificial |
 | [**Portfólio**](https://wesleybarros.netlify.app/) | Meu site pessoal com projetos e trajetória |
-| **VigIA Tech** | Acompanhamento de rondas e ocorrências de TI hospitalar |
 
 <img src="./assets/divider.svg" alt="" width="100%"/>
 
