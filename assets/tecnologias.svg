@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-label="Microsoft 365, Active Directory, Zabbix, Windows, Redes, Suporte Técnico, HTML, CSS, JavaScript">
+  <style>
+    .badge{fill:#07301c;stroke:#22c55e;stroke-opacity:.55}
+    .t{font:600 21px 'Segoe UI',Arial,sans-serif;fill:#ecfccb;text-anchor:middle}
+    .dot{fill:#a3e635}
+    .slide{animation:slide 22s linear infinite}
+    @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-1200px)}}
+  </style>
+  <rect width="1200" height="92" rx="18" fill="#04150d"/>
+  <defs><clipPath id="clip"><rect width="1200" height="92" rx="18"/></clipPath></defs>
+  <g clip-path="url(#clip)">
+    <g class="slide">
+      <!-- conjunto 1 -->
+      <g>
+        <rect x="20" y="24" width="200" height="44" rx="22" class="badge"/><circle cx="48" cy="46" r="5" class="dot"/><text x="128" y="54" class="t">Microsoft 365</text>
+        <rect x="240" y="24" width="220" height="44" rx="22" class="badge"/><circle cx="268" cy="46" r="5" class="dot"/><text x="358" y="54" class="t">Active Directory</text>
+        <rect x="480" y="24" width="150" height="44" rx="22" class="badge"/><circle cx="508" cy="46" r="5" class="dot"/><text x="563" y="54" class="t">Zabbix</text>
+        <rect x="650" y="24" width="160" height="44" rx="22" class="badge"/><circle cx="678" cy="46" r="5" class="dot"/><text x="738" y="54" class="t">Windows</text>
+        <rect x="830" y="24" width="140" height="44" rx="22" class="badge"/><circle cx="858" cy="46" r="5" class="dot"/><text x="908" y="54" class="t">Redes</text>
+        <rect x="990" y="24" width="190" height="44" rx="22" class="badge"/><circle cx="1018" cy="46" r="5" class="dot"/><text x="1093" y="54" class="t">JavaScript</text>
+      </g>
+      <!-- conjunto 2 (cópia para loop contínuo) -->
+      <g transform="translate(1200,0)">
+        <rect x="20" y="24" width="200" height="44" rx="22" class="badge"/><circle cx="48" cy="46" r="5" class="dot"/><text x="128" y="54" class="t">Microsoft 365</text>
+        <rect x="240" y="24" width="220" height="44" rx="22" class="badge"/><circle cx="268" cy="46" r="5" class="dot"/><text x="358" y="54" class="t">Active Directory</text>
+        <rect x="480" y="24" width="150" height="44" rx="22" class="badge"/><circle cx="508" cy="46" r="5" class="dot"/><text x="563" y="54" class="t">Zabbix</text>
+        <rect x="650" y="24" width="160" height="44" rx="22" class="badge"/><circle cx="678" cy="46" r="5" class="dot"/><text x="738" y="54" class="t">Windows</text>
+        <rect x="830" y="24" width="140" height="44" rx="22" class="badge"/><circle cx="858" cy="46" r="5" class="dot"/><text x="908" y="54" class="t">Redes</text>
+        <rect x="990" y="24" width="190" height="44" rx="22" class="badge"/><circle cx="1018" cy="46" r="5" class="dot"/><text x="1093" y="54" class="t">JavaScript</text>
+      </g>
+    </g>
+  </g>
+</svg>

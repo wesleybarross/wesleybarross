@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Wesley Barros — Analista de Infraestrutura Pleno">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04150d"/>
+      <stop offset="0.55" stop-color="#07301c"/>
+      <stop offset="1" stop-color="#0a4a28"/>
+    </linearGradient>
+    <linearGradient id="lime" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a3e635"/>
+      <stop offset="1" stop-color="#22c55e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a3e635" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#a3e635" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#a3e635" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <style>
+    .name{font:800 64px 'Segoe UI',Arial,sans-serif;fill:#ffffff;letter-spacing:1px}
+    .role{font:600 27px 'Segoe UI',Arial,sans-serif;fill:#d9f99d}
+    .line{font:500 25px 'Consolas','Courier New',monospace;fill:#ecfccb;opacity:0}
+    .small{font:500 19px 'Segoe UI',Arial,sans-serif;fill:#bbf7d0}
+    .l1{animation:show 12s infinite}
+    .l2{animation:show 12s infinite;animation-delay:3s}
+    .l3{animation:show 12s infinite;animation-delay:6s}
+    .l4{animation:show 12s infinite;animation-delay:9s}
+    @keyframes show{0%{opacity:0;transform:translateY(8px)}4%{opacity:1;transform:translateY(0)}21%{opacity:1}25%,100%{opacity:0}}
+    .cursor{animation:blink 1s steps(1) infinite}
+    @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+    .pulse{animation:pulse 3.2s ease-in-out infinite;transform-origin:center}
+    @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+    .float{animation:float 6s ease-in-out infinite}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+    .dash{stroke-dasharray:10 14;animation:march 2.4s linear infinite}
+    @keyframes march{to{stroke-dashoffset:-48}}
+    .bar{animation:grow 3s ease-in-out infinite alternate;transform-origin:left center}
+    @keyframes grow{from{transform:scaleX(.72)}to{transform:scaleX(1)}}
+  </style>
+
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <circle cx="1050" cy="40" r="260" fill="url(#glow)"/>
+  <circle cx="90" cy="340" r="200" fill="url(#glow)" opacity="0.6"/>
+
+  <!-- anéis decorativos -->
+  <g class="float" fill="none" stroke="#a3e635">
+    <circle cx="1015" cy="165" r="92" stroke-opacity="0.35" stroke-width="2"/>
+    <circle cx="1015" cy="165" r="66" stroke-opacity="0.55" stroke-width="2" class="dash"/>
+    <circle cx="1015" cy="165" r="40" stroke-opacity="0.8" stroke-width="2"/>
+  </g>
+  <text x="1015" y="182" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="42" font-weight="800" fill="#a3e635">WB</text>
+  <circle cx="1015" cy="73" r="7" fill="#a3e635" class="pulse"/>
+  <circle cx="1107" cy="165" r="5" fill="#d9f99d" class="pulse"/>
+  <circle cx="923" cy="165" r="5" fill="#d9f99d" class="pulse"/>
+
+  <text x="70" y="92" class="small" letter-spacing="4">OLÁ, EU SOU</text>
+  <text x="66" y="160" class="name">Wesley Barros</text>
+  <rect x="70" y="182" width="330" height="6" rx="3" fill="url(#lime)" class="bar"/>
+  <text x="70" y="228" class="role">Analista de Infraestrutura Pleno</text>
+
+  <g>
+    <text x="70" y="282" class="line l1">&gt; Suporte Técnico e Infraestrutura</text>
+    <text x="70" y="282" class="line l2">&gt; Microsoft 365 · Active Directory</text>
+    <text x="70" y="282" class="line l3">&gt; Monitoramento · Zabbix</text>
+    <text x="70" y="282" class="line l4">&gt; Sempre em busca de inovação</text>
+  </g>
+  <rect x="70" y="300" width="14" height="26" fill="#a3e635" class="cursor"/>
+  <text x="98" y="322" class="small">São Paulo, Brasil</text>
+</svg>
