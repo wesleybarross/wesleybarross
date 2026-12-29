@@ -45,6 +45,10 @@ Trabalho com suporte técnico, infraestrutura, Microsoft 365, Active Directory e
   </picture>
 </div>
 
+<div align="center">
+  <img src="https://gh-stats.com/api?username=wesleybarross&show_icons=true&theme=tokyonight" alt="Estatísticas do GitHub de Wesley Barros"/>
+</div>
+
 <img src="./assets/divider.svg" alt="" width="100%"/>
 
 ## Contato
